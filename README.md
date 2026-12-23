@@ -4,7 +4,7 @@ A retro, pixel-art web app that turns healthy habits into a game, helping studen
 
 **1st Runner-Up, App/Web Dev category, GIIS Next Gen Hackathon.** Built as a team project.
 
-**Demo:** https://giis-hackathon-2025-main.vercel.app
+**Demo:** https://pixelwellness.vercel.app
 
 ## Features
 
